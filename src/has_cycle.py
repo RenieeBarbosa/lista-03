@@ -9,7 +9,6 @@ def has_cycle(head: MyNode) -> bool:
         lento = lento.next
         rapido = rapido.next.next
 
-
         if lento == rapido:
             return True
 
